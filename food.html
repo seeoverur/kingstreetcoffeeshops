@@ -4,8 +4,8 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Food Places That Sell Coffee on King Street | Charleston, SC</title>
-  <meta name="description" content="The best food places that sell coffee on King Street in Charleston, SC. Find cafés, restaurants, and eateries serving great coffee alongside their menus."/>
-  <meta name="keywords" content="food places that sell coffee king street charleston, restaurants with coffee charleston, cafes with food king street, coffee and food charleston sc"/>
+  <meta name="description" content="The best food places that sell coffee on King Street in Charleston, SC. All-day breakfast, burritos, wraps, and lunch spots that pour great coffee alongside their menus."/>
+  <meta name="keywords" content="food places that sell coffee king street charleston, restaurants with coffee charleston, cafes with food king street, all day breakfast king street, coffee and food charleston sc"/>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet"/>
@@ -141,6 +141,14 @@
       max-width: 700px;
     }
 
+    .intro-section p a {
+      color: var(--dark);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .intro-section p a:hover { color: var(--accent); }
+
     /* ── LISTING CARDS ── */
     .listings-section {
       padding: 0 60px 64px;
@@ -190,6 +198,13 @@
       margin-bottom: 6px;
     }
 
+    .listing-card h3 a {
+      color: var(--dark);
+      text-decoration: none;
+    }
+
+    .listing-card h3 a:hover { color: var(--accent); }
+
     .listing-meta {
       font-size: 0.82rem;
       color: #888;
@@ -199,20 +214,20 @@
       gap: 12px;
     }
 
-    .open-dot {
-      display: inline-block;
-      width: 7px; height: 7px;
-      background: #5caa72;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
     .listing-card p {
       font-size: 0.88rem;
       color: #5a5a5a;
       line-height: 1.65;
       margin-bottom: 14px;
     }
+
+    .listing-card p a {
+      color: var(--dark);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .listing-card p a:hover { color: var(--accent); }
 
     .coffee-badge {
       font-size: 0.8rem;
@@ -367,6 +382,7 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 767px) {
       .top-nav { padding: 12px 20px; }
+      .nav-right { gap: 16px; }
       .page-header,
       .intro-section,
       .listings-section,
@@ -381,18 +397,19 @@
 
 <!-- ── NAV ── -->
 <nav class="top-nav">
-  <a href="kingstreetcoffeeshop.html" class="nav-logo">KC</a>
+  <a href="index.html" class="nav-logo" aria-label="King Street Coffee Shop home">KS</a>
   <div class="nav-right">
-    <a href="kingstreetcoffeeshop.html">Directory</a>
-    <a href="kingstreetcoffeeshop-about.html">About</a>
+    <a href="food.html">Food</a>
+    <a href="about.html">About</a>
+    <a href="index.html#directory" class="btn-order">Directory</a>
   </div>
 </nav>
 
 <!-- ── PAGE HEADER ── -->
 <header class="page-header">
-  <p class="breadcrumb-line"><a href="kingstreetcoffeeshop.html">Home</a> &nbsp;/&nbsp; Food Places That Sell Coffee</p>
+  <p class="breadcrumb-line"><a href="index.html">Home</a> &nbsp;/&nbsp; Food Places That Sell Coffee</p>
   <h1>Food Places That Sell Coffee on King Street</h1>
-  <p>Not every great cup of coffee comes from a dedicated café. Some of the best coffee on King Street is poured at restaurants, brunch spots, and casual eateries that take their drinks just as seriously as their food.</p>
+  <p>Not every great cup of coffee comes from a dedicated café. Some of the best coffee on King Street is poured at breakfast spots, lunch counters, and casual eateries where the food comes first and the drinks keep pace.</p>
 </header>
 
 <!-- ── INTRO ── -->
@@ -400,13 +417,13 @@
   <div class="row align-items-center g-5">
     <div class="col-lg-6">
       <h2>Where Good Food Meets Great Coffee</h2>
-      <p>Charleston's King Street dining scene has quietly become one of the best places in the Southeast to eat and drink well — and that includes the coffee. Across the strip and surrounding blocks, you'll find breakfast joints, brunch spots, sandwich counters, and casual lunch spots where the espresso machine gets as much attention as the kitchen.</p>
-      <p>This page is dedicated to those hybrid spots: places where you came for the food and left thinking about the latte. Whether you want a full eggs-and-toast breakfast with a proper flat white, or a quick sandwich and an iced coffee before an afternoon of shopping, King Street has exactly what you're looking for.</p>
+      <p>King Street's dining scene is one of the best in the Southeast, and that includes what's in the cup. Across the strip and the surrounding blocks you'll find breakfast joints, brunch spots, sandwich counters, and casual lunch stops where the kitchen leads and the espresso machine keeps up.</p>
+      <p>This page covers those hybrid spots, where you come for the food and the latte is a bonus. For all-day breakfast, <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a> at 471 King Street is the easy pick, with a <a href="best-charleston-breakfast-burrito.html">breakfast burrito</a> or chicken caesar wrap any time of day. For a quick sandwich and an iced coffee before an afternoon of shopping, the rest of King Street has plenty of options.</p>
     </div>
     <div class="col-lg-6">
       <img
         src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80"
-        alt="Food and coffee together at a King Street café"
+        alt="Breakfast plate and coffee at a King Street café"
         style="width:100%; height:310px; object-fit:cover; border-radius:10px; display:block;"
       />
     </div>
@@ -417,19 +434,18 @@
 <section class="listings-section">
   <div class="row g-4">
 
-    <!-- Card 1 -->
+    <!-- Card 1: Sweet Palm Cafe -->
     <div class="col-md-6 col-lg-4">
       <div class="listing-card">
-        <img src="https://images.unsplash.com/photo-1525193612562-0ec53b0e5d7c?w=800&q=80" alt="Brunch spot with coffee King Street Charleston"/>
+        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800&q=80" alt="All-day breakfast at Sweet Palm Cafe on King Street, Charleston"/>
         <div class="listing-card-body">
-          <span class="listing-tag">Brunch &amp; Coffee</span>
-          <h3>The Morning Table</h3>
+          <span class="listing-tag">Breakfast All Day</span>
+          <h3><a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a></h3>
           <div class="listing-meta">
-            <span class="open-dot"></span>Open Now
-            <span><i class="bi bi-geo-alt"></i> Upper King</span>
+            <span><i class="bi bi-geo-alt"></i> 471 King Street</span>
           </div>
-          <p>A proper sit-down brunch spot where the coffee program gets the same care as the kitchen. The espresso is sourced locally, and the drip is always fresh. Order something off the egg menu and a cortado — you won't regret it.</p>
-          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Espresso · Drip · Cold Brew</div>
+          <p>An all-day breakfast café where the food leads. Order a <a href="best-charleston-breakfast-burrito.html">breakfast burrito</a>, the popular chicken caesar wrap, or a full breakfast plate from open to close, then add a latte or an energy drink to go.</p>
+          <div class="coffee-badge"><i class="bi bi-egg-fried"></i> All-Day Breakfast · Wraps · Lattes</div>
         </div>
       </div>
     </div>
@@ -437,16 +453,15 @@
     <!-- Card 2 -->
     <div class="col-md-6 col-lg-4">
       <div class="listing-card">
-        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80" alt="Sandwich café with lattes Charleston"/>
+        <img src="https://images.unsplash.com/photo-1525193612562-0ec53b0e5d7c?w=800&q=80" alt="Brunch spot with coffee on King Street, Charleston"/>
         <div class="listing-card-body">
-          <span class="listing-tag">Sandwiches &amp; Café</span>
-          <h3>Counter & Press</h3>
+          <span class="listing-tag">Brunch &amp; Coffee</span>
+          <h3>The Morning Table</h3>
           <div class="listing-meta">
-            <span class="open-dot"></span>Open Now
-            <span><i class="bi bi-geo-alt"></i> Lower King</span>
+            <span><i class="bi bi-geo-alt"></i> Upper King</span>
           </div>
-          <p>Pressed sandwiches, seasonal soups, and a surprisingly excellent latte bar tucked into the corner. The lunch crowd fills it up quickly — get here early or expect a short wait that's absolutely worth it.</p>
-          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Lattes · Cappuccino · Iced Coffee</div>
+          <p>A proper sit-down brunch spot where the coffee program gets the same care as the kitchen. The espresso is sourced locally, and the drip is always fresh. Order something off the egg menu and a cortado.</p>
+          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Espresso · Drip · Cold Brew</div>
         </div>
       </div>
     </div>
@@ -454,16 +469,15 @@
     <!-- Card 3 -->
     <div class="col-md-6 col-lg-4">
       <div class="listing-card">
-        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Casual eatery with coffee King Street"/>
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80" alt="Sandwich café with lattes in Charleston"/>
         <div class="listing-card-body">
-          <span class="listing-tag">Casual Eats</span>
-          <h3>Plate &amp; Perch</h3>
+          <span class="listing-tag">Sandwiches &amp; Café</span>
+          <h3>Counter &amp; Press</h3>
           <div class="listing-meta">
-            <span class="open-dot"></span>Open Now
-            <span><i class="bi bi-geo-alt"></i> King &amp; Calhoun</span>
+            <span><i class="bi bi-geo-alt"></i> Lower King</span>
           </div>
-          <p>A fast-casual spot that refuses to cut corners on the drink side. The house drip rotates weekly, and the oat milk latte has earned a devoted following among the lunch regulars who come back every weekday.</p>
-          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Drip · Lattes · Oat Milk Options</div>
+          <p>Pressed sandwiches, seasonal soups, and a surprisingly good latte bar tucked into the corner. The lunch crowd fills it quickly, so get there early or expect a short wait.</p>
+          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Lattes · Cappuccino · Iced Coffee</div>
         </div>
       </div>
     </div>
@@ -471,16 +485,15 @@
     <!-- Card 4 -->
     <div class="col-md-6 col-lg-4">
       <div class="listing-card">
-        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80" alt="Bakery café with espresso Charleston"/>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Casual eatery with coffee on King Street"/>
         <div class="listing-card-body">
-          <span class="listing-tag">Bakery &amp; Espresso</span>
-          <h3>Flour & Fold</h3>
+          <span class="listing-tag">Casual Eats</span>
+          <h3>Plate &amp; Perch</h3>
           <div class="listing-meta">
-            <span class="open-dot"></span>Open Now
-            <span><i class="bi bi-geo-alt"></i> Cannonborough</span>
+            <span><i class="bi bi-geo-alt"></i> King &amp; Calhoun</span>
           </div>
-          <p>Artisan pastries and fresh-baked breads paired with a tight espresso menu. The croissant and flat white combination is the kind of thing that makes a slow Saturday morning feel like a special occasion.</p>
-          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Flat White · Espresso · Macchiato</div>
+          <p>A fast-casual spot that doesn't cut corners on the drink side. The house drip rotates weekly, and the oat milk latte is a favorite with the weekday lunch regulars.</p>
+          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Drip · Lattes · Oat Milk Options</div>
         </div>
       </div>
     </div>
@@ -488,16 +501,15 @@
     <!-- Card 5 -->
     <div class="col-md-6 col-lg-4">
       <div class="listing-card">
-        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800&q=80" alt="Breakfast spot with coffee downtown Charleston"/>
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80" alt="Bakery café with espresso in Charleston"/>
         <div class="listing-card-body">
-          <span class="listing-tag">Breakfast All Day</span>
-          <h3>Early Bird Kitchen</h3>
+          <span class="listing-tag">Bakery &amp; Espresso</span>
+          <h3>Flour &amp; Fold</h3>
           <div class="listing-meta">
-            <span class="open-dot"></span>Open Now
-            <span><i class="bi bi-geo-alt"></i> King Street</span>
+            <span><i class="bi bi-geo-alt"></i> Upper King</span>
           </div>
-          <p>All-day breakfast served with coffee that's actually worth ordering. The avocado toast and a vanilla latte is the house pairing everyone seems to end up with — and there's a good reason for that.</p>
-          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Lattes · Drip · Seasonal Specials</div>
+          <p>Artisan pastries and fresh-baked breads paired with a tight espresso menu. A croissant and a flat white make a slow Saturday morning feel like an occasion.</p>
+          <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Flat White · Espresso · Macchiato</div>
         </div>
       </div>
     </div>
@@ -505,15 +517,14 @@
     <!-- Card 6 -->
     <div class="col-md-6 col-lg-4">
       <div class="listing-card">
-        <img src="https://images.unsplash.com/photo-1498579150354-977475b7ea0b?w=800&q=80" alt="Lunch spot with cold brew Charleston"/>
+        <img src="https://images.unsplash.com/photo-1498579150354-977475b7ea0b?w=800&q=80" alt="Lunch spot with cold brew in Charleston"/>
         <div class="listing-card-body">
           <span class="listing-tag">Lunch &amp; Cold Brew</span>
           <h3>The Noon Break</h3>
           <div class="listing-meta">
-            <span class="open-dot"></span>Open Now
             <span><i class="bi bi-geo-alt"></i> Upper King</span>
           </div>
-          <p>Built for the midday crowd: fast, fresh lunch options alongside cold brew on tap and a rotating menu of iced lattes. The grain bowls are popular, and the coffee keeps the afternoon going.</p>
+          <p>Built for the midday crowd, with fast, fresh lunch options alongside cold brew on tap and a rotating menu of iced lattes. The grain bowls are popular, and the coffee keeps the afternoon going.</p>
           <div class="coffee-badge"><i class="bi bi-cup-hot-fill"></i> Cold Brew · Iced Latte · Nitro</div>
         </div>
       </div>
@@ -525,20 +536,20 @@
 <!-- ── IMAGE BREAK ── -->
 <img
   src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1600&q=80"
-  alt="Coffee and food Charleston King Street"
+  alt="Coffee and food on King Street in Charleston"
   class="img-break"
 />
 
 <!-- ── WHY IT MATTERS ── -->
 <section class="why-section">
-  <h2>Why Coffee &amp; Food Go Together</h2>
+  <h2>Why Food &amp; Coffee Go Together</h2>
   <div class="row g-4">
 
     <div class="col-md-6 col-lg-3">
       <div class="why-card">
         <span class="why-icon"><i class="bi bi-egg-fried"></i></span>
-        <h4>A Complete Experience</h4>
-        <p>The best meals deserve the best drinks to go with them. A well-made espresso or a creamy latte rounds out a meal in a way that nothing else quite does.</p>
+        <h4>A Complete Meal</h4>
+        <p>A good breakfast or lunch is better with the right drink beside it. A well-made espresso or a creamy latte rounds out the plate in a way nothing else quite does.</p>
       </div>
     </div>
 
@@ -546,7 +557,7 @@
       <div class="why-card">
         <span class="why-icon"><i class="bi bi-clock"></i></span>
         <h4>One Stop, Done</h4>
-        <p>When your food spot also does great coffee, you don't need to plan two separate stops. Eat well, drink well, get on with your day — King Street makes that easy.</p>
+        <p>When your food spot also makes great coffee, you don't need to plan two stops. Eat well, grab a drink, and get on with your day.</p>
       </div>
     </div>
 
@@ -554,7 +565,7 @@
       <div class="why-card">
         <span class="why-icon"><i class="bi bi-people-fill"></i></span>
         <h4>Built for Lingering</h4>
-        <p>Food-and-coffee spots tend to encourage you to stay a little longer. They're designed for conversation, for catching up, for turning a meal into an actual break in your day.</p>
+        <p>Food-and-coffee spots invite you to stay a little longer. They're made for conversation, catching up, and turning a meal into a real break in the day.</p>
       </div>
     </div>
 
@@ -562,7 +573,7 @@
       <div class="why-card">
         <span class="why-icon"><i class="bi bi-star-fill"></i></span>
         <h4>Quality Across the Board</h4>
-        <p>A place that takes its food seriously usually takes its coffee seriously too. The standards that make a great kitchen tend to carry through to everything on the menu.</p>
+        <p>A place that takes its food seriously usually takes its coffee seriously too. The standards behind a great kitchen carry through to the rest of the menu.</p>
       </div>
     </div>
 
@@ -574,7 +585,7 @@
   <div class="row g-5">
     <div class="col-lg-5">
       <h2>Types of Food &amp; Coffee Spots on King Street</h2>
-      <p>King Street isn't short on options when it comes to eating and drinking well in the same place. Here's a breakdown of the main formats you'll find in the neighborhood.</p>
+      <p>King Street has no shortage of places to eat and drink well under one roof. These are the main formats you'll find in the neighborhood.</p>
     </div>
     <div class="col-lg-7">
 
@@ -583,8 +594,8 @@
           <span style="font-size:1.5rem; color:var(--accent);"><i class="bi bi-sunrise-fill"></i></span>
         </div>
         <div class="col">
-          <h4>Breakfast &amp; Brunch Cafés</h4>
-          <p>Morning-focused spots that serve full menus alongside a proper espresso bar. These tend to be the best of both worlds — kitchen quality food with barista-level coffee.</p>
+          <h4>All-Day Breakfast &amp; Brunch Cafés</h4>
+          <p>Breakfast-focused spots that serve full menus alongside an espresso bar, often well past the morning rush. Expect kitchen-quality food first, with lattes and espresso to match.</p>
         </div>
       </div>
 
@@ -604,7 +615,7 @@
         </div>
         <div class="col">
           <h4>Bakeries with Espresso Bars</h4>
-          <p>Fresh-baked goods and a focused coffee menu. Usually smaller and more neighborhood-oriented — the kind of place locals guard jealously and tell visiting friends about quietly.</p>
+          <p>Fresh-baked goods and a focused coffee menu. Usually smaller and more neighborhood-oriented, the kind of place locals tell visiting friends about.</p>
         </div>
       </div>
 
@@ -614,7 +625,7 @@
         </div>
         <div class="col">
           <h4>All-Day Casual Eateries</h4>
-          <p>Open from morning through late afternoon, these spots serve a flexible menu — light bites, heavier plates, coffee drinks, and often energy drinks — all under one roof.</p>
+          <p>Open from morning through the afternoon with a flexible menu of breakfast plates, wraps, and heartier lunches, plus coffee drinks and often energy drinks, all under one roof.</p>
         </div>
       </div>
 
@@ -633,8 +644,8 @@
         An independent local directory
       </p>
       <div class="footer-links">
-        <a href="kingstreetcoffeeshop.html">Directory</a>
-        <a href="kingstreetcoffeeshop-about.html">About</a>
+        <a href="index.html#directory">Directory</a>
+        <a href="about.html">About</a>
       </div>
       <div class="footer-social">
         <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
@@ -648,27 +659,30 @@
         <a href="#">Black Tap Craft Coffee</a><br/>
         <a href="#">The Daily</a><br/>
         <a href="#">Kudu Coffee &amp; Craft Beer</a><br/>
+        <a href="best-charleston-breakfast-burrito.html">Best Breakfast Burrito</a><br/>
         <a href="#">Revelator Coffee</a><br/>
         <a href="#">Bitty &amp; Beau's Coffee</a><br/>
-        <a href="#">Mercantile &amp; Mash</a>
+        <a href="#">Mercantile &amp; Mash</a><br/>
+        <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a>
       </p>
     </div>
 
     <div class="col-md-3">
       <h5>Explore</h5>
       <p>
-        <a href="kingstreetcoffeeshop.html">Home</a><br/>
-        <a href="kingstreetcoffeeshop-about.html">About</a><br/>
-        <a href="#">Food &amp; Coffee</a><br/>
+        <a href="index.html">Home</a><br/>
+        <a href="food.html">Food + Coffee</a><br/>
         <a href="#">Espresso Bars</a><br/>
         <a href="#">Cold Brew</a><br/>
-        <a href="#">Energy Drinks</a>
+        <a href="#">Energy Drinks</a><br/>
+        <a href="best-strawberry-matcha-charleston.html">Best Strawberry Matchas</a><br/>
+        <a href="about.html">About</a>
       </p>
     </div>
 
   </div>
   <div class="footer-bottom">
-    © 2025 King Street Coffee Guide · Charleston, SC · An independent local directory
+    © 2026 King Street Coffee Guide · Charleston, SC · An independent local directory
     &nbsp;|&nbsp;
     <a href="#">Terms of Service</a>
     &nbsp;|&nbsp;

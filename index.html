@@ -4,8 +4,8 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>King Street Coffee Shop | Charleston, SC</title>
-  <meta name="description" content="Discover the best coffee shops on King Street Charleston SC. Lattes, espresso, energy drinks, and great food near King Street."/>
-  <meta name="keywords" content="king street coffee shop, king street coffee charleston, coffee shop charleston sc, best coffee king street, sweet palm coffee charleston"/>
+  <meta name="description" content="Find the best coffee shops and cafés on King Street in Charleston, SC. All-day breakfast, burritos, wraps, and fresh food, plus lattes and espresso near King Street."/>
+  <meta name="keywords" content="king street coffee shop, king street coffee charleston, coffee shop charleston sc, best coffee king street, king street breakfast charleston, sweet palm cafe charleston"/>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet"/>
@@ -193,6 +193,14 @@
       margin-bottom: 16px;
     }
 
+    .learn-card p a {
+      color: var(--dark);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .learn-card p a:hover { color: var(--accent); }
+
     .text-link {
       font-weight: 700;
       font-size: 0.92rem;
@@ -249,23 +257,6 @@
 
     footer a:hover { color: var(--accent); }
 
-    .open-dot {
-      display: inline-block;
-      width: 9px; height: 9px;
-      background: #5caa72;
-      border-radius: 50%;
-      margin-right: 6px;
-      vertical-align: middle;
-    }
-
-    .footer-links { margin-top: 14px; }
-    .footer-links a {
-      font-weight: 700;
-      color: rgba(255,255,255,0.85);
-      text-decoration: underline;
-      margin-right: 18px;
-    }
-
     .footer-social { margin-top: 14px; }
     .footer-social a {
       font-size: 1.5rem;
@@ -287,6 +278,7 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 767px) {
       .top-nav { padding: 12px 20px; }
+      .nav-right { gap: 16px; }
       .hero { height: 400px; }
       .hero-text { padding: 30px 24px; }
       .hero-text h1 { font-size: 2rem; }
@@ -301,19 +293,28 @@
 </head>
 <body>
 
+<!-- ── NAV ── -->
+<nav class="top-nav">
+  <a href="index.html" class="nav-logo" aria-label="King Street Coffee Shop home">KS</a>
+  <div class="nav-right">
+    <a href="food.html">Food</a>
+    <a href="about.html">About</a>
+    <a href="#directory" class="btn-order">Directory</a>
+  </div>
+</nav>
 
 <!-- ── HERO ── -->
 <section class="hero">
   <img
     src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600&q=80"
-    alt="King Street Coffee Shop Charleston SC"
+    alt="Coffee and breakfast at a café on King Street in Charleston, SC"
   />
   <div class="hero-overlay"></div>
   <div class="hero-text">
     <p class="eyebrow">Welcome to</p>
     <h1>King Street Coffee Shop</h1>
-    <p class="tagline">Your King Street Charleston Coffee Guide</p>
-    <a href="#" target="_blank" rel="noopener" class="btn-hero">Coffee Shop Directory</a>
+    <p class="tagline">Your King Street Charleston Café, Food &amp; Coffee Guide</p>
+    <a href="#directory" class="btn-hero">Coffee Shop Directory</a>
   </div>
 </section>
 
@@ -326,11 +327,11 @@
       <div class="learn-card">
         <img
           src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=80"
-          alt="Coffee latte King Street Charleston"
+          alt="Latte at a King Street coffee shop in Charleston"
         />
         <h3>Taste the difference</h3>
-        <p>Our directory features a diverse selection of King Street coffee shops — from precision specialty bars to cozy all-day cafés — catering to a wide range of tastes and preferences.</p>
-        <a href="#directory" class="text-link">View Directory</a>
+        <p>Our directory covers a wide range of King Street coffee shops, from precision espresso bars to all-day cafés serving real breakfast and lunch. Whether you want a full plate before a day of shopping or a quick pour-over between stops, there's a spot on King Street that fits.</p>
+        <a href="#directory-list" class="text-link">View Directory</a>
       </div>
     </div>
 
@@ -338,10 +339,11 @@
       <div class="learn-card">
         <img
           src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=900&q=80"
-          alt="Coffee food and drinks Charleston"
+          alt="Breakfast food and drinks at a Charleston café"
         />
-        <h3>Experience our Hospitality Today</h3>
-        <p>We're excited to welcome you to where you'll find creamy lattes, vibrant energy drinks, and fresh food like the beloved chicken caesar wrap, all sure to leave you smiling.</p>
+        <h3>Breakfast and lunch on King Street</h3>
+        <p>For food first and coffee second, <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a> at 471 King Street serves all-day breakfast. Stop in for a <a href="best-charleston-breakfast-burrito.html">breakfast burrito</a>, the popular chicken caesar wrap, or a full plate any time of day, then add a creamy latte or an energy drink on the way out.</p>
+        <a href="food.html" class="text-link">Explore Food + Coffee</a>
       </div>
     </div>
 
@@ -352,19 +354,19 @@
 <div class="photo-grid">
   <img
     src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80"
-    alt="Coffee shop interior King Street Charleston"
+    alt="Café interior on King Street in Charleston"
   />
   <img
     src="food1.jpg"
-    alt="shops Coffee"
+    alt="Breakfast plate at a King Street café in Charleston"
   />
   <img
     src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=80"
-    alt="Latte art Charleston coffee shop"
+    alt="Latte art at a Charleston coffee shop"
   />
   <img
     src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=900&q=80"
-    alt="Energy drinks Charleston"
+    alt="Energy drinks at a Charleston café"
   />
 </div>
 
@@ -373,47 +375,47 @@
   <div class="row g-5">
 
     <div class="col-md-5">
-      <h5>King Street &amp; Charleston, SC</h5>
+      <h5>King Street, Charleston, SC</h5>
       <p>
-        <a href="" target="_blank" rel="noopener">coffee shops</a><br/>
-        King Street, Charleston, SC<br/>
-        <span class="open-dot"></span><span style="color:#fff; font-weight:600;">Open Now</span>
+        <a href="#directory-list">Coffee Shop &amp; Café Directory</a><br/>
+        King Street, Charleston, SC
       </p>
-     
+
       <div class="footer-social">
         <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
         <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
       </div>
     </div>
 
-    <div class="col-md-4">
+    <div class="col-md-4" id="directory-list">
       <h5>King Street Coffee Directory</h5>
       <p>
         <a href="#">Black Tap Craft Coffee</a><br/>
         <a href="#">The Daily</a><br/>
         <a href="#">Kudu Coffee &amp; Craft Beer</a><br/>
-        <a href="best-charleston-breakfast-burrito.html">Best Breakfast &amp; Burrito</a><br/>
+        <a href="best-charleston-breakfast-burrito.html">Best Breakfast Burrito</a><br/>
         <a href="#">Revelator Coffee</a><br/>
         <a href="#">Bitty &amp; Beau's Coffee</a><br/>
-        <a href="#">Mercantile &amp; Mash</a><br>
-        <a href="www.sweetpalmcoffee.com">Sweet Palm Cafe</a>
+        <a href="#">Mercantile &amp; Mash</a><br/>
+        <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a>
       </p>
     </div>
 
     <div class="col-md-3">
       <h5>Explore</h5>
       <p>
+        <a href="food.html">Food + Coffee</a><br/>
         <a href="#">Espresso Bars</a><br/>
         <a href="#">Cold Brew</a><br/>
-        <a href="#">Food + Coffee</a><br/>
         <a href="#">Energy Drinks</a><br/>
-        <a href="best-strawberry-matcha-charleston.html">Best Strawberry Matchas</a>
+        <a href="best-strawberry-matcha-charleston.html">Best Strawberry Matchas</a><br/>
+        <a href="about.html">About</a>
       </p>
     </div>
 
   </div>
   <div class="footer-bottom">
-    © 2025 King Street Coffee Guide · Charleston, SC · An independent local directory
+    © 2026 King Street Coffee Guide · Charleston, SC · An independent local directory
     &nbsp;|&nbsp;
     <a href="#">Terms of Service</a>
     &nbsp;|&nbsp;
